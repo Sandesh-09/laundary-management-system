@@ -1,8 +1,11 @@
 # Mini Laundry Order Management System
 
-This project is a fully working mini laundry order management system with separate backend and frontend folders.
+This project is a simple and functional Mini Laundry Order Management System built using a backend-first approach. It allows a dry cleaning store to create orders, track their status, calculate billing, and view dashboard insights.
 
-## Project Structure
+---
+
+## 📁 Project Structure
+
 
 ```text
 project-root/
@@ -10,51 +13,53 @@ project-root/
   frontend/
 ```
 
-## Tech Stack
+
+---
+
+## 🛠 Tech Stack
 
 ### Backend
-
 - Node.js
 - Express
 - Nodemon
-- In-memory storage using arrays
+- In-memory storage (arrays)
 
 ### Frontend
-
-- React
-- Vite
+- React (Vite)
 - Fetch API
 
-## Features
+---
+
+## 🚀 Features Implemented
 
 ### Backend
-
 - Create laundry orders
-- Calculate total order amount from garment type and quantity
-- Generate unique order IDs
+- Automatic bill calculation based on garment type and quantity
+- Unique order ID generation
 - Default order status as `RECEIVED`
-- Update order status only in this flow:
-  - `RECEIVED -> PROCESSING -> READY -> DELIVERED`
+- Strict status flow:
+  - `RECEIVED → PROCESSING → READY → DELIVERED`
 - Filter orders by:
   - status
   - customer name
   - phone
-- Dashboard summary:
+- Dashboard data:
   - total orders
   - total revenue
   - orders per status
 
 ### Frontend
-
 - Create Order page
 - Orders List page
-- Status update action
+- Update order status
 - Dashboard page
-- API integration with backend at `http://localhost:5000`
+- API integration with backend (`http://localhost:5000`)
 
-## Backend Setup
+---
 
-Open a terminal in VS Code and run:
+## ⚙️ Setup Instructions
+
+### 1. Run Backend
 
 ```bash
 cd backend
@@ -62,15 +67,16 @@ npm install
 npm run dev
 ```
 
-Backend runs on:
+Backend runs at:
 
 ```text
 http://localhost:5000
 ```
 
-## Frontend Setup
 
-Open another terminal in VS Code and run:
+---
+
+### 2. Run Frontend
 
 ```bash
 cd frontend
@@ -78,7 +84,7 @@ npm install
 npm run dev
 ```
 
-Frontend runs on:
+Frontend runs at:
 
 ```text
 http://localhost:5173
@@ -140,16 +146,56 @@ Example:
 - Pants = 15
 - Saree = 20
 
-## How to Run in VS Code
+---
 
-1. Open the project root folder in VS Code.
-2. Open one terminal for backend and one terminal for frontend.
-3. Start backend first.
-4. Start frontend next.
-5. Open the frontend URL shown by Vite in your browser.
+## 🤖 AI Usage Report
 
-## Notes
+This project was built using AI tools such as ChatGPT and Codex.
 
-- No database is used.
-- All data is stored in memory, so restarting the backend clears existing orders.
-- Backend and frontend are already separated into their own folders.
+### Tools Used
+- ChatGPT
+- Codex
+
+### Sample Prompts Used
+- "Build a Node.js Express API for laundry order management"
+- "Create React frontend to display and update orders"
+- "Add filtering and dashboard APIs"
+
+### Where AI Helped
+- Generated initial backend structure (routes, APIs)
+- Helped create frontend components
+- Speeded up development process
+
+### Issues with AI Code
+- Some API logic was incorrect
+- Status flow allowed skipping steps initially
+- Missing validations in some parts
+
+### Improvements Made
+- Fixed status flow validation
+- Improved API logic and filtering
+- Cleaned code structure for readability
+
+---
+
+## ⚖️ Tradeoffs
+
+- Used in-memory storage instead of database (for simplicity)
+- Did not implement authentication
+- UI kept simple and functional
+
+---
+
+## 🚀 Future Improvements
+
+- Add MongoDB database
+- Add authentication (JWT)
+- Improve UI/UX
+- Add estimated delivery date
+- Deploy application
+
+---
+
+## 🎯 Conclusion
+
+This project demonstrates quick execution, effective use of AI tools, and practical problem-solving while building a working system.
